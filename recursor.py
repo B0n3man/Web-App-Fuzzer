@@ -1,7 +1,8 @@
-#Used to recursively send POST requests to a url with a predefined payload.
+#Used to recursively send GET requests to a url with a predefined payload.
 import requests #importing requests library to send HTTP requests
+import Interceptor.Interceptor as interceptor #importing the interceptor module to set the target url
 
-def send_requests(url, keyword, payload):
+def send_get_requests(url, keyword, payload):
     for item in payload: #loop to go through every payload
         string = url.replace(keyword, item, 1) #replace the keyword in the url with the payload
         response = requests.get(string) #send a GET request to the modified url
