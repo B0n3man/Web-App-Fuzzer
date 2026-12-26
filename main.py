@@ -5,6 +5,7 @@ from Interceptor.Interceptor import send_post_requests
 
 print("Welcome to the Web App Fuzzer!")
 
+#===== TEMPORARY CODE =====
 switch = input("Do you want to send GET requests or POST requests? ") #Asking the user what type of requests they want to send to the url
 if switch.lower() == "get":
     print("Enter the URL you want to fuzz:") #URL input by the user to fuzz
@@ -21,7 +22,8 @@ if switch.lower() == "get":
         return payload
     
     send_get_requests(url, keyword, get_payload()) #function to send the requests to the url
-    
+#===== TEMPORARY CODE =====
+
 elif switch.lower() == "post":
     print("Enter the URL you want to fuzz:") #URL input by the user to fuzz
     url = input()
