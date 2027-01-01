@@ -84,3 +84,5 @@ Use this tool only against applications you own or have explicit permission to t
 - The interceptor module is not implemented.
 - Requests do not currently have a configurable timeout or rate limit.
 - There is no automated test suite or dependency manifest yet.
+
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/B0n3man/Web-App-Fuzzer)
